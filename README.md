@@ -253,7 +253,7 @@ Every layer is checked against known numbers.
 | | |
 |---|---|
 | ![Executive Overview](Images/Executive%20Overview.png) | ![Growth and Demand](Images/Growth%20%26%20Demand%20.png) |
-| ![Category and Product](Images/Category%20%26%20Product%20.png) | ![Seller Marketplace](Images/Seller%20Marketplace%20.png) |
+| ![Category and Product](Images/Category%20%26%20Product%20.png) | ![Seller Marketplace](Images/Seller%20Marketplace.png) |
 | ![Regional and Freight](Images/Regional%20%26%20Freight%20.png) | ![Delivery and Fulfilment](Images/Delivery%20%26%20Fulfilment%20.png) |
 | ![Experience and Reviews](Images/Experience%20%26%20Reviews.png) | ![Payments and Basket](Images/Payments%20%26%20Basket%20.png) |
 
