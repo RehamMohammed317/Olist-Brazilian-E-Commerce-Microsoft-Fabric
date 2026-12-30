@@ -6,7 +6,7 @@
 ![Power BI](https://img.shields.io/badge/Power%20BI-Semantic%20Model%20%26%20Report-F2C811)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-A complete data engineering project: nine raw CSV files are loaded, cleaned and modelled into a **star schema** on **Microsoft Fabric**, orchestrated by a single **Data Pipeline**, and served to a **Power BI** report through a semantic model.
+A complete data engineering project: nine raw CSV files are loaded, cleaned and modelled into a **Galaxy schema** on **Microsoft Fabric**, orchestrated by a single **Data Pipeline**, and served to a **Power BI** report through a semantic model.
 
 ![Report landing page](Images/landing%20page.png)
 
@@ -43,7 +43,7 @@ What the project delivers:
 
 - A **Medallion architecture** (Bronze, Silver, Gold) inside one Fabric Lakehouse.
 - **18 PySpark notebooks**: 8 for Silver and 10 for Gold, one per table.
-- A **star schema** with 3 fact tables and 7 dimension tables, including a **Slowly Changing Dimension (Type 2)** and **junk dimensions**.
+- A **Galaxy schema** with 3 fact tables and 7 dimension tables, including a **Slowly Changing Dimension (Type 2)** and **junk dimensions**.
 - A **metadata-driven pipeline** that loads Bronze, runs every notebook in the right order, retries on failure and runs on a daily schedule.
 - **Built-in data quality**: bad rows are never silently deleted, they are moved to `rejected_*` tables with a reason.
 - A **semantic model** and a **Power BI report** on top of the Gold layer.
@@ -77,7 +77,7 @@ All three layers live in one Lakehouse (`olist_lakehouse`) as Delta tables, in t
 | Storage format | Delta Lake |
 | Processing | Apache Spark, PySpark notebooks |
 | Orchestration | Fabric Data Pipeline (Data Factory) |
-| Modelling | Dimensional modelling (Kimball star schema) |
+| Modelling | Dimensional modelling (Galaxy schema) |
 | Serving | Power BI semantic model and report, DAX |
 | Version control | Git and GitHub |
 
@@ -158,7 +158,7 @@ Silver turns raw text into trusted, typed data. All eight notebooks follow the s
 
 ## 8. Gold layer
 
-Gold is a **star schema** built for analysis.
+Gold is a **Galaxy schema** built for analysis.
 
 ```mermaid
 erDiagram
