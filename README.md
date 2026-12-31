@@ -250,13 +250,29 @@ Every layer is checked against known numbers.
 
 ### Report pages
 
-| | |
-|---|---|
-| ![Executive Overview](Images/Executive%20Overview.png) | ![Growth and Demand](Images/Growth%20%26%20Demand.png) |
-| ![Category and Product](Images/Category%20%26%20Product%20.png) | ![Seller Marketplace](Images/Seller%20Marketplace.png) |
-| ![Regional and Freight](Images/Regional%20%26%20Freight%20.png) | ![Delivery and Fulfilment](Images/Delivery%20%26%20Fulfilment.png) |
-| ![Experience and Reviews](Images/Experience%20%26%20Reviews.png) | ![Payments and Basket](Images/Payments%20%26%20Basket%20.png) |
+#### Executive Overview
+![Executive Overview](Images/Executive%20Overview.png)
 
+#### Growth & Demand
+![Growth and Demand](Images/Growth%20%26%20Demand.png)
+
+#### Category & Product
+![Category and Product](Images/Category%20%26%20Product%20.png)
+
+#### Seller Marketplace
+![Seller Marketplace](Images/Seller%20Marketplace.png)
+
+#### Regional & Freight
+![Regional and Freight](Images/Regional%20%26%20Freight%20.png)
+
+#### Delivery & Fulfilment
+![Delivery and Fulfilment](Images/Delivery%20%26%20Fulfilment.png)
+
+#### Experience & Reviews
+![Experience and Reviews](Images/Experience%20%26%20Reviews.png)
+
+#### Payments & Basket
+![Payments and Basket](Images/Payments%20%26%20Basket%20.png)
 ---
 
 ## 12. Key design decisions
